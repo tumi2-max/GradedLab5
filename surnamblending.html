@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="surnamblending.css">
+    
+</head>
+<body>
+    
+    <h1>Mr. Surname Blender</h1>
+
+<div>
+    <span>Surname:</span>
+    <input id="surname" type="text" size="20" />
+</div>
+
+<div>
+    <span>Font:</span>
+    <select id="font">
+        <option>Arial</option>
+        <option>Verdana</option>
+        <option>Times New Roman</option>
+        <option>Comic Sans MS</option>
+    </select>
+</div>
+
+<div>
+    <span>Color:</span>
+    <select id="colorSelect">
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+    </select>
+    
+    <span>Size:</span>
+    <input type="number" id="fontSizeInput" placeholder="16" value="16" style="width: 50px;">
+</div>
+
+<div>
+    <span>Position:</span>
+    <input id="sequential" name="pos" type="radio" value="seq" checked="checked" /> Sequential
+    <input id="random" name="pos" type="radio" value="rand" /> Random
+    <input id="reverse" name="pos" type="radio" value="rev" /> Reverse
+</div>
+
+<br>
+<button onclick="blendSurname()">Blend Now</button>
+
+<hr>
+
+<div id="output" style="position: relative; width: 500px; height: 300px; border: 1px solid #ccc; overflow: auto;">
+</div>
+
+
+<script src = "surnamblending.js"></script>
+</body>
+</html>
